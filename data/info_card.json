@@ -1,13 +1,14 @@
 {
-  "user": "hanumath",
+  "user": "hanu",
   "host": "github",
   "fields": [
-    { "label": "Role", "value": "CS + Data Science @ Rutgers" },
-    { "label": "Stack", "value": "Python, TypeScript, SQL, React" },
-    { "label": "Tools", "value": "Docker, Git, PyTorch" },
-    { "label": "Focus", "value": "ML Engineering & Data Science" },
-    { "label": "Highlights", "value": "NEMO++ @ Princeton MNFC Lab" },
-    { "label": "Highlights", "value": "CriciQ — full-stack IPL analytics" },
-    { "label": "Highlights", "value": "Pericope — AI research paper assistant" }
+    {"label": "Role", "value": "Data Science + CS @ Rutgers '27"},
+    {"label": "Stack", "value": "Python, SQL, Java, JavaScript, R"},
+    {"label": "ML", "value": "LLM eval, RAG, NLP, CV, GBMs"},
+    {"label": "Backend", "value": "FastAPI, Django, Postgres, Docker"},
+    {"label": "Highlights", "value": "HackRU 2026 1st place: TrialWright"},
+    {"label": "Highlights", "value": "RAISE 2026 finalist (top 9/188)"},
+    {"label": "Highlights", "value": "NEMO-SAFE @ Princeton MNFC"},
+    {"label": "Status", "value": "Open to 2027 new-grad roles"}
   ]
 }

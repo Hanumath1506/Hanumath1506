@@ -1,37 +1,38 @@
 <div align="center">
 
-<h3><code>avi@github ~ $ ./contributions.sh</code></h3>
-<img src="assets/heatmap.svg" width="860" alt="Animated contribution heatmap" />
+<h3><code>hanu@github ~ $ whoami</code></h3>
+<img src="assets/info-card.svg" width="490" alt="Info card: Data Science + CS at Rutgers '27, open to 2027 new-grad roles" />
 
-<br><br>
+<br>
 
-<h3><code>avi@github ~ $ whoami</code></h3>
-<img src="assets/info-card.svg" width="490" alt="Neofetch-style info card" />
+**Data Science & CS @ Rutgers '27 · Machine Learning, NLP & Data Engineering · Open to 2027 new-grad roles**
+
+[Portfolio](https://hanumath1506.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/hanumathchowdary) · [Email](mailto:hanumath2304@gmail.com)
 
 </div>
 
 ---
 
+### What I've built
+
+| | |
+| --- | --- |
+| 🏆 **[TrialWright](https://github.com/Yash-Lalwani/TrialWright)** | AI pre-flight review for clinical trial protocols. **1st Place Overall + Regeneron Track, HackRU 2026.** I built the evaluation benchmark: 90% precision vs. 10% for a bare LLM prompt on 65 injected errors. |
+| 📦 **[Shipment Weight Estimation](https://github.com/Hanumath1506/Shipment-Weight-Estimation)** | ML library for Perseuss LLC predicting packed shipment weight from 66,224 real shipments (0.61 lb MAE, 92% within 1 lb). |
+| 📰 **[Headlines Under the Microscope](https://github.com/Hanumath1506/headlines-under-the-microscope-nlp)** | Open-weights NLP study of 10,500 AI news headlines. **RAISE 2026 finalist (top 9 of 188)** and NJBDA 2026 poster Honorable Mention. |
+| 📚 **[Pericope](https://github.com/Hanumath1506/pericope)** | Full-stack RAG research assistant: React, FastAPI, Qdrant, Firebase. [Live demo](https://pericope-xi.vercel.app). |
+| 🔬 **NEMO-SAFE** (private) | Django plugin + Flask daemon at Princeton's Micro-Nano Fabrication Center that auto-mounts researchers' network drives on tool login, replacing USB transfers for 376 users. |
+| 🏏 **[CricIQ](https://github.com/Hanumath1506/criciq)** | IPL analytics on 1,200+ matches of ball-by-ball data. [Live app](https://criciq-app.streamlit.app). |
+
+**Languages:** Python · SQL · Java · JavaScript · R  
+**ML & data:** scikit-learn · LightGBM · XGBoost · Hugging Face · RAG · YOLO / RF-DETR · pandas  
+**Backend & infra:** FastAPI · Django · Flask · PostgreSQL · Firebase · Docker · Linux
+
+---
+
 <div align="center">
 
-### how this is built
-
-Every visual on this page is a hand-rolled, self-contained SVG — no third-party
-stats badges, no embedded JavaScript. Animation comes entirely from
-[SMIL](https://developer.mozilla.org/en-US/docs/Web/SVG/SVG_animation_with_SMIL)
-(`<animate>` / `<animateTransform>`), which GitHub's sanitizer leaves alone,
-and every style is a plain SVG presentation attribute rather than `<style>` or
-`style="..."` (both of which GitHub strips from embedded SVGs).
-
-| script | what it does |
-| --- | --- |
-| `scripts/make_info_card.py` | renders a neofetch-style panel whose lines fade + slide in on a stagger |
-| `scripts/fetch_contributions.py` | scrapes the public `github.com/users/<user>/contributions` fragment and writes `data/contributions.json` |
-| `scripts/render_heatmap_svg.py` | renders that JSON as a 53×7 heatmap with a diagonal slide-down reveal, legend, and stats footer |
-
-The heatmap refreshes daily via
-[`.github/workflows/update-profile-art.yml`](.github/workflows/update-profile-art.yml),
-which re-scrapes contributions, re-renders the SVG, and commits the result
-straight back to this repo.
+<h3><code>hanu@github ~ $ ./contributions.sh</code></h3>
+<img src="assets/heatmap.svg" width="860" alt="Animated contribution heatmap" />
 
 </div>
