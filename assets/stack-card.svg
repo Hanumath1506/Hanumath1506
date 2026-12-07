@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="324" viewBox="0 0 860 324" role="img" aria-label="Tech stack card" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="0.54" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<radialGradient id="orb0"><stop offset="0" stop-color="#58a6ff" stop-opacity="0.55"/><stop offset="0.58" stop-color="#58a6ff" stop-opacity="0.14"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb1"><stop offset="0" stop-color="#39d353" stop-opacity="0.32"/><stop offset="0.58" stop-color="#39d353" stop-opacity="0.08"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb2"><stop offset="0" stop-color="#a371f7" stop-opacity="0.5"/><stop offset="0.58" stop-color="#a371f7" stop-opacity="0.12"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb3"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.42"/><stop offset="0.58" stop-color="#2dd4bf" stop-opacity="0.10"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+<clipPath id="clip"><rect width="860" height="324" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="860" height="324" fill="url(#bg)"/>
+<circle cx="110" cy="20" r="190" fill="url(#orb0)"><animate attributeName="r" values="190;218;190" dur="7.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;1;0.75" dur="7.0s" repeatCount="indefinite"/></circle>
+<circle cx="560" cy="60" r="170" fill="url(#orb1)"><animate attributeName="r" values="170;195;170" dur="8.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;1;0.75" dur="8.7s" repeatCount="indefinite"/></circle>
+<circle cx="470" cy="250" r="170" fill="url(#orb2)"><animate attributeName="r" values="170;195;170" dur="10.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;1;0.75" dur="10.4s" repeatCount="indefinite"/></circle>
+<circle cx="830" cy="210" r="150" fill="url(#orb3)"><animate attributeName="r" values="150;172;150" dur="12.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;1;0.75" dur="12.1s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="0.5" y="0.5" width="859" height="323" rx="18" fill="none" stroke="#2f81f7" stroke-opacity="0.45"/>
+<rect x="26" y="24" width="808" height="276" rx="18" fill="#0d1117" fill-opacity="0.55" stroke="#2f81f7" stroke-opacity="0.5"/>
+<text x="46" y="66" font-size="27" font-weight="800" fill="#e6edf3">Toolkit</text>
+<text x="47" y="90" font-size="13" font-weight="600" fill="#8b949e" letter-spacing="0.4">What I build with, grouped by layer</text>
+<text x="800" y="66" font-size="13" font-weight="700" fill="#58a6ff" text-anchor="end">&gt; stack.scan<tspan fill="#58a6ff"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/> _</tspan></text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" begin="0.15s" dur="0.6s" fill="freeze"/>
+<circle cx="52" cy="134" r="5" fill="#58a6ff"/>
+<text x="66" y="138" font-size="13" font-weight="700" fill="#e6edf3">Languages</text>
+<rect x="214" y="119" width="67" height="26" rx="13" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.6"/>
+<text x="248" y="137" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Python</text>
+<rect x="291.4" y="119" width="47" height="26" rx="13" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.6"/>
+<text x="315" y="137" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">SQL</text>
+<rect x="348.09999999999997" y="119" width="54" height="26" rx="13" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.6"/>
+<text x="375" y="137" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Java</text>
+<rect x="411.7" y="119" width="95" height="26" rx="13" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.6"/>
+<text x="459" y="137" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">JavaScript</text>
+<rect x="516.7" y="119" width="33" height="26" rx="13" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.6"/>
+<text x="533" y="137" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">R</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.33s" dur="0.6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" begin="0.33s" dur="0.6s" fill="freeze"/>
+<circle cx="52" cy="180" r="5" fill="#a371f7"/>
+<text x="66" y="184" font-size="13" font-weight="700" fill="#e6edf3">ML &amp; AI</text>
+<rect x="214" y="165" width="109" height="26" rx="13" fill="#a371f7" fill-opacity="0.12" stroke="#a371f7" stroke-opacity="0.6"/>
+<text x="268" y="183" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">scikit-learn</text>
+<rect x="332.8" y="165" width="81" height="26" rx="13" fill="#a371f7" fill-opacity="0.12" stroke="#a371f7" stroke-opacity="0.6"/>
+<text x="373" y="183" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">LightGBM</text>
+<rect x="424.0" y="165" width="74" height="26" rx="13" fill="#a371f7" fill-opacity="0.12" stroke="#a371f7" stroke-opacity="0.6"/>
+<text x="461" y="183" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">XGBoost</text>
+<rect x="508.3" y="165" width="109" height="26" rx="13" fill="#a371f7" fill-opacity="0.12" stroke="#a371f7" stroke-opacity="0.6"/>
+<text x="563" y="183" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Hugging Face</text>
+<rect x="627.1" y="165" width="47" height="26" rx="13" fill="#a371f7" fill-opacity="0.12" stroke="#a371f7" stroke-opacity="0.6"/>
+<text x="650" y="183" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">RAG</text>
+<rect x="683.8000000000001" y="165" width="123" height="26" rx="13" fill="#a371f7" fill-opacity="0.12" stroke="#a371f7" stroke-opacity="0.6"/>
+<text x="745" y="183" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">YOLO / RF-DETR</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.51s" dur="0.6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" begin="0.51s" dur="0.6s" fill="freeze"/>
+<circle cx="52" cy="226" r="5" fill="#39c5cf"/>
+<text x="66" y="230" font-size="13" font-weight="700" fill="#e6edf3">Backend &amp; Data</text>
+<rect x="214" y="211" width="74" height="26" rx="13" fill="#39c5cf" fill-opacity="0.12" stroke="#39c5cf" stroke-opacity="0.6"/>
+<text x="251" y="229" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">FastAPI</text>
+<rect x="298.3" y="211" width="67" height="26" rx="13" fill="#39c5cf" fill-opacity="0.12" stroke="#39c5cf" stroke-opacity="0.6"/>
+<text x="332" y="229" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Django</text>
+<rect x="375.70000000000005" y="211" width="60" height="26" rx="13" fill="#39c5cf" fill-opacity="0.12" stroke="#39c5cf" stroke-opacity="0.6"/>
+<text x="406" y="229" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Flask</text>
+<rect x="446.20000000000005" y="211" width="95" height="26" rx="13" fill="#39c5cf" fill-opacity="0.12" stroke="#39c5cf" stroke-opacity="0.6"/>
+<text x="494" y="229" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">PostgreSQL</text>
+<rect x="551.2" y="211" width="81" height="26" rx="13" fill="#39c5cf" fill-opacity="0.12" stroke="#39c5cf" stroke-opacity="0.6"/>
+<text x="592" y="229" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Supabase</text>
+<rect x="642.4000000000001" y="211" width="67" height="26" rx="13" fill="#39c5cf" fill-opacity="0.12" stroke="#39c5cf" stroke-opacity="0.6"/>
+<text x="676" y="229" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Qdrant</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.69s" dur="0.6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" begin="0.69s" dur="0.6s" fill="freeze"/>
+<circle cx="52" cy="272" r="5" fill="#3fb950"/>
+<text x="66" y="276" font-size="13" font-weight="700" fill="#e6edf3">Infra &amp; Tools</text>
+<rect x="214" y="257" width="67" height="26" rx="13" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.6"/>
+<text x="248" y="275" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Docker</text>
+<rect x="291.4" y="257" width="60" height="26" rx="13" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.6"/>
+<text x="322" y="275" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Linux</text>
+<rect x="361.9" y="257" width="47" height="26" rx="13" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.6"/>
+<text x="385" y="275" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Git</text>
+<rect x="418.59999999999997" y="257" width="81" height="26" rx="13" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.6"/>
+<text x="459" y="275" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Firebase</text>
+<rect x="509.79999999999995" y="257" width="67" height="26" rx="13" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.6"/>
+<text x="544" y="275" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Vercel</text>
+<rect x="587.1999999999999" y="257" width="74" height="26" rx="13" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.6"/>
+<text x="624" y="275" font-size="12.5" font-weight="600" fill="#e6edf3" text-anchor="middle">Tableau</text>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "title": "Toolkit",
+  "subtitle": "What I build with, grouped by layer",
+  "groups": [
+    {"name": "Languages", "color": "#58a6ff", "items": ["Python", "SQL", "Java", "JavaScript", "R"]},
+    {"name": "ML & AI", "color": "#a371f7", "items": ["scikit-learn", "LightGBM", "XGBoost", "Hugging Face", "RAG", "YOLO / RF-DETR"]},
+    {"name": "Backend & Data", "color": "#39c5cf", "items": ["FastAPI", "Django", "Flask", "PostgreSQL", "Supabase", "Qdrant"]},
+    {"name": "Infra & Tools", "color": "#3fb950", "items": ["Docker", "Linux", "Git", "Firebase", "Vercel", "Tableau"]}
+  ]
+}

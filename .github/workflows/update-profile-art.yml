@@ -29,8 +29,11 @@ jobs:
       - name: Render heatmap SVG
         run: python scripts/render_heatmap_svg.py data/contributions.json -o assets/heatmap.svg
 
+      - name: Render profile signal + toolkit cards
+        run: python scripts/render_signal_cards.py -u Hanumath1506
+
       - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: update contribution heatmap [skip ci]"
-          file_pattern: "data/contributions.json assets/heatmap.svg"
+          file_pattern: "data/contributions.json assets/heatmap.svg assets/profile-signal.svg assets/stack-card.svg"

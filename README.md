@@ -9,6 +9,10 @@
 
 [Portfolio](https://hanumath1506.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/hanumathchowdary) · [Email](mailto:hanumath2304@gmail.com)
 
+<br>
+
+<img src="assets/profile-signal.svg" width="860" alt="Profile Signal: contributions, longest streak, active days and public repos, refreshed daily" />
+
 </div>
 
 ---
@@ -24,9 +28,9 @@
 | 🔬 **NEMO-SAFE** (private) | Django plugin + Flask daemon at Princeton's Micro-Nano Fabrication Center that auto-mounts researchers' network drives on tool login, replacing USB transfers for 376 users. |
 | 🏏 **[CricIQ](https://github.com/Hanumath1506/criciq)** | IPL analytics on 1,200+ matches of ball-by-ball data. [Live app](https://criciq-app.streamlit.app). |
 
-**Languages:** Python · SQL · Java · JavaScript · R  
-**ML & data:** scikit-learn · LightGBM · XGBoost · Hugging Face · RAG · YOLO / RF-DETR · pandas  
-**Backend & infra:** FastAPI · Django · Flask · PostgreSQL · Firebase · Docker · Linux
+<div align="center">
+<img src="assets/stack-card.svg" width="860" alt="Toolkit. Languages: Python, SQL, Java, JavaScript, R. ML and AI: scikit-learn, LightGBM, XGBoost, Hugging Face, RAG, YOLO / RF-DETR. Backend and data: FastAPI, Django, Flask, PostgreSQL, Supabase, Qdrant. Infra and tools: Docker, Linux, Git, Firebase, Vercel, Tableau." />
+</div>
 
 ---
 

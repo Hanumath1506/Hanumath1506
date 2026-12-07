@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="260" viewBox="0 0 860 260" role="img" aria-label="Profile stats card" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="0.54" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<radialGradient id="orb0"><stop offset="0" stop-color="#58a6ff" stop-opacity="0.55"/><stop offset="0.58" stop-color="#58a6ff" stop-opacity="0.14"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb1"><stop offset="0" stop-color="#39d353" stop-opacity="0.32"/><stop offset="0.58" stop-color="#39d353" stop-opacity="0.08"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb2"><stop offset="0" stop-color="#a371f7" stop-opacity="0.5"/><stop offset="0.58" stop-color="#a371f7" stop-opacity="0.12"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient>
+<radialGradient id="orb3"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0.42"/><stop offset="0.58" stop-color="#2dd4bf" stop-opacity="0.10"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+<clipPath id="clip"><rect width="860" height="260" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="860" height="260" fill="url(#bg)"/>
+<circle cx="110" cy="20" r="190" fill="url(#orb0)"><animate attributeName="r" values="190;218;190" dur="7.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;1;0.75" dur="7.0s" repeatCount="indefinite"/></circle>
+<circle cx="560" cy="60" r="170" fill="url(#orb1)"><animate attributeName="r" values="170;195;170" dur="8.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;1;0.75" dur="8.7s" repeatCount="indefinite"/></circle>
+<circle cx="470" cy="250" r="170" fill="url(#orb2)"><animate attributeName="r" values="170;195;170" dur="10.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;1;0.75" dur="10.4s" repeatCount="indefinite"/></circle>
+<circle cx="830" cy="210" r="150" fill="url(#orb3)"><animate attributeName="r" values="150;172;150" dur="12.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;1;0.75" dur="12.1s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="0.5" y="0.5" width="859" height="259" rx="18" fill="none" stroke="#2f81f7" stroke-opacity="0.45"/>
+<rect x="26" y="24" width="808" height="212" rx="18" fill="#0d1117" fill-opacity="0.55" stroke="#2f81f7" stroke-opacity="0.5"/>
+<text x="46" y="66" font-size="27" font-weight="800" fill="#e6edf3">Profile Signal</text>
+<text x="47" y="90" font-size="13" font-weight="600" fill="#8b949e" letter-spacing="0.4">Live GitHub activity, refreshed daily</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.15s" dur="0.6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" begin="0.15s" dur="0.6s" fill="freeze"/>
+<rect x="46" y="108" width="176" height="108" rx="16" fill="#0d1117" fill-opacity="0.85" stroke="#58a6ff" stroke-opacity="0.55"/>
+<text x="66" y="136" font-size="12" font-weight="700" fill="#8b949e" letter-spacing="0.8">Contributions</text>
+<text x="66" y="174" font-size="32" font-weight="800" fill="#58a6ff">288</text>
+<text x="129" y="174" font-size="11" fill="#8b949e">past year</text>
+<rect x="66" y="190" width="136" height="6" rx="3" fill="#30363d"/>
+<rect x="66" y="190" width="0" height="6" rx="3" fill="#58a6ff"><animate attributeName="width" from="0" to="41.6" begin="0.50s" dur="1.1s" fill="freeze"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.30s" dur="0.6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" begin="0.30s" dur="0.6s" fill="freeze"/>
+<rect x="240" y="108" width="176" height="108" rx="16" fill="#0d1117" fill-opacity="0.85" stroke="#39c5cf" stroke-opacity="0.55"/>
+<text x="260" y="136" font-size="12" font-weight="700" fill="#8b949e" letter-spacing="0.8">Longest streak</text>
+<text x="260" y="174" font-size="32" font-weight="800" fill="#39c5cf">91d</text>
+<text x="323" y="174" font-size="11" fill="#8b949e">consecutive days</text>
+<rect x="260" y="190" width="136" height="6" rx="3" fill="#30363d"/>
+<rect x="260" y="190" width="0" height="6" rx="3" fill="#39c5cf"><animate attributeName="width" from="0" to="103.1" begin="0.65s" dur="1.1s" fill="freeze"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" begin="0.45s" dur="0.6s" fill="freeze"/>
+<rect x="434" y="108" width="176" height="108" rx="16" fill="#0d1117" fill-opacity="0.85" stroke="#a371f7" stroke-opacity="0.55"/>
+<text x="454" y="136" font-size="12" font-weight="700" fill="#8b949e" letter-spacing="0.8">Active days</text>
+<text x="454" y="174" font-size="32" font-weight="800" fill="#a371f7">112</text>
+<text x="517" y="174" font-size="11" fill="#8b949e">of 366</text>
+<rect x="454" y="190" width="136" height="6" rx="3" fill="#30363d"/>
+<rect x="454" y="190" width="0" height="6" rx="3" fill="#a371f7"><animate attributeName="width" from="0" to="41.6" begin="0.80s" dur="1.1s" fill="freeze"/></rect>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.6s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0,10" to="0,0" begin="0.60s" dur="0.6s" fill="freeze"/>
+<rect x="628" y="108" width="176" height="108" rx="16" fill="#0d1117" fill-opacity="0.85" stroke="#3fb950" stroke-opacity="0.55"/>
+<text x="648" y="136" font-size="12" font-weight="700" fill="#8b949e" letter-spacing="0.8">Public repos</text>
+<text x="648" y="174" font-size="32" font-weight="800" fill="#3fb950">13</text>
+<text x="692" y="174" font-size="11" fill="#8b949e">and counting</text>
+<rect x="648" y="190" width="136" height="6" rx="3" fill="#30363d"/>
+<rect x="648" y="190" width="0" height="6" rx="3" fill="#3fb950"><animate attributeName="width" from="0" to="88.4" begin="0.95s" dur="1.1s" fill="freeze"/></rect>
+</g>
+</svg>
